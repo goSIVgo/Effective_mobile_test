@@ -1,0 +1,17 @@
+
+.DS_Store
+Thumbs.db
+desktop.ini
+._.DS_Store
+
+
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+.swp
+*~
+
+
+*.tmp
+*.log
